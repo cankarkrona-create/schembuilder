@@ -55,7 +55,7 @@ public class PrinterScreen extends Screen {
     }
 
     @Override
-    public void onFilesDropped(List<Path> paths) {
+public void filesDragged(List<Path> paths) {
         for (Path p : paths) {
             if (!p.getFileName().toString().endsWith(".schem")) continue;
             try {
