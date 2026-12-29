@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "schemprinter",
+  "version": "${version}",
+  "name": "Schematic Printer",
+  "description": "Builds a .schem in survival using blocks from your inventory.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.schemprinter.SchemPrinter"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
